@@ -1,0 +1,211 @@
+student_id,subject,internal,external,semester
+1001,Machine Learning,29,32,5
+1001,Computer Networks,31,33,5
+1001,Software Engineering,32,41,5
+1002,Data Structures,47,65,3
+1002,DBMS,48,62,3
+1002,Operating Systems,38,58,3
+1003,Data Structures,49,70,3
+1003,DBMS,39,69,3
+1003,Operating Systems,40,62,3
+1004,Control Systems,46,61,5
+1004,Power Electronics,41,63,5
+1004,High Voltage Engg,48,63,5
+1005,Data Structures,26,40,3
+1005,DBMS,23,28,3
+1005,Operating Systems,32,36,3
+1006,Signals & Systems,22,29,3
+1006,Electronics,27,41,3
+1006,Circuit Theory,29,38,3
+1007,Machine Learning,26,31,5
+1007,Computer Networks,32,46,5
+1007,Software Engineering,22,29,5
+1008,Surveying,44,72,3
+1008,Structural Analysis,47,61,3
+1008,Concrete Tech,42,57,3
+1009,Control Systems,37,52,5
+1009,Power Electronics,41,45,5
+1009,High Voltage Engg,42,51,5
+1010,Data Structures,38,55,3
+1010,DBMS,34,64,3
+1010,Operating Systems,36,46,3
+1011,Machine Learning,38,54,5
+1011,Computer Networks,39,47,5
+1011,Software Engineering,37,51,5
+1012,Thermodynamics,31,28,3
+1012,Fluid Mechanics,22,34,3
+1012,Engg Drawing,30,46,3
+1013,Thermodynamics,35,56,3
+1013,Fluid Mechanics,31,58,3
+1013,Engg Drawing,40,65,3
+1014,Signals & Systems,19,37,3
+1014,Electronics,28,48,3
+1014,Circuit Theory,19,35,3
+1015,Circuit Analysis,48,61,3
+1015,Electrical Machines,36,56,3
+1015,Power Systems,43,74,3
+1016,Data Structures,34,62,3
+1016,DBMS,31,64,3
+1016,Operating Systems,34,57,3
+1017,Data Structures,38,75,3
+1017,DBMS,50,58,3
+1017,Operating Systems,39,60,3
+1018,Highway Engg,28,59,5
+1018,Geo Tech,42,45,5
+1018,Environmental Engg,30,56,5
+1019,Signals & Systems,26,47,3
+1019,Electronics,30,42,3
+1019,Circuit Theory,24,45,3
+1020,Highway Engg,47,70,5
+1020,Geo Tech,40,62,5
+1020,Environmental Engg,40,71,5
+1021,Surveying,21,36,3
+1021,Structural Analysis,19,37,3
+1021,Concrete Tech,22,38,3
+1022,VLSI Design,19,32,5
+1022,Embedded Systems,21,40,5
+1022,Microprocessors,29,34,5
+1023,Control Systems,34,52,5
+1023,Power Electronics,35,55,5
+1023,High Voltage Engg,31,55,5
+1024,Data Structures,29,28,3
+1024,DBMS,25,28,3
+1024,Operating Systems,22,40,3
+1025,Thermodynamics,29,45,3
+1025,Fluid Mechanics,25,35,3
+1025,Engg Drawing,24,43,3
+1026,Machine Learning,33,63,5
+1026,Computer Networks,40,54,5
+1026,Software Engineering,30,56,5
+1027,Machine Learning,26,28,5
+1027,Computer Networks,27,46,5
+1027,Software Engineering,19,48,5
+1028,Signals & Systems,49,69,3
+1028,Electronics,36,63,3
+1028,Circuit Theory,41,61,3
+1029,Machine Learning,33,54,5
+1029,Computer Networks,40,55,5
+1029,Software Engineering,41,44,5
+1030,Circuit Analysis,47,72,3
+1030,Electrical Machines,41,62,3
+1030,Power Systems,37,75,3
+1031,Circuit Analysis,39,61,3
+1031,Electrical Machines,45,59,3
+1031,Power Systems,38,70,3
+1032,Machine Design,45,61,5
+1032,Manufacturing Tech,47,63,5
+1032,CAD/CAM,38,74,5
+1033,Highway Engg,29,31,5
+1033,Geo Tech,22,31,5
+1033,Environmental Engg,32,37,5
+1034,Signals & Systems,39,48,3
+1034,Electronics,37,64,3
+1034,Circuit Theory,38,49,3
+1035,Signals & Systems,30,37,3
+1035,Electronics,30,46,3
+1035,Circuit Theory,23,45,3
+1036,Data Structures,23,30,3
+1036,DBMS,28,38,3
+1036,Operating Systems,31,41,3
+1037,Data Structures,42,66,3
+1037,DBMS,50,69,3
+1037,Operating Systems,42,60,3
+1038,VLSI Design,22,47,5
+1038,Embedded Systems,30,43,5
+1038,Microprocessors,24,46,5
+1039,Signals & Systems,41,49,3
+1039,Electronics,42,44,3
+1039,Circuit Theory,42,56,3
+1040,Highway Engg,37,61,5
+1040,Geo Tech,34,52,5
+1040,Environmental Engg,35,52,5
+1041,Data Structures,31,53,3
+1041,DBMS,32,52,3
+1041,Operating Systems,42,61,3
+1042,Data Structures,36,42,3
+1042,DBMS,31,44,3
+1042,Operating Systems,39,55,3
+1043,VLSI Design,30,35,5
+1043,Embedded Systems,28,43,5
+1043,Microprocessors,30,28,5
+1044,Machine Learning,31,54,5
+1044,Computer Networks,31,51,5
+1044,Software Engineering,37,53,5
+1045,Circuit Analysis,26,39,3
+1045,Electrical Machines,29,45,3
+1045,Power Systems,23,42,3
+1046,Highway Engg,32,49,5
+1046,Geo Tech,39,48,5
+1046,Environmental Engg,29,65,5
+1047,VLSI Design,20,34,5
+1047,Embedded Systems,29,43,5
+1047,Microprocessors,29,46,5
+1048,Highway Engg,22,31,5
+1048,Geo Tech,22,35,5
+1048,Environmental Engg,20,37,5
+1049,Thermodynamics,26,32,3
+1049,Fluid Mechanics,18,29,3
+1049,Engg Drawing,22,32,3
+1050,Data Structures,49,55,3
+1050,DBMS,40,70,3
+1050,Operating Systems,43,65,3
+1051,Signals & Systems,40,70,3
+1051,Electronics,49,57,3
+1051,Circuit Theory,43,57,3
+1052,Data Structures,28,29,3
+1052,DBMS,20,46,3
+1052,Operating Systems,19,35,3
+1053,Circuit Analysis,30,41,3
+1053,Electrical Machines,30,44,3
+1053,Power Systems,25,42,3
+1054,Highway Engg,24,37,5
+1054,Geo Tech,27,31,5
+1054,Environmental Engg,28,34,5
+1055,Thermodynamics,19,33,3
+1055,Fluid Mechanics,20,45,3
+1055,Engg Drawing,20,28,3
+1056,Machine Design,39,61,5
+1056,Manufacturing Tech,32,43,5
+1056,CAD/CAM,32,64,5
+1057,Circuit Analysis,31,42,3
+1057,Electrical Machines,28,35,3
+1057,Power Systems,30,48,3
+1058,VLSI Design,29,59,5
+1058,Embedded Systems,38,46,5
+1058,Microprocessors,41,46,5
+1059,VLSI Design,38,64,5
+1059,Embedded Systems,47,73,5
+1059,Microprocessors,43,58,5
+1060,Circuit Analysis,22,40,3
+1060,Electrical Machines,26,45,3
+1060,Power Systems,25,30,3
+1061,Data Structures,39,52,3
+1061,DBMS,32,42,3
+1061,Operating Systems,31,63,3
+1062,Circuit Analysis,27,28,3
+1062,Electrical Machines,27,29,3
+1062,Power Systems,25,44,3
+1063,Thermodynamics,30,60,3
+1063,Fluid Mechanics,38,57,3
+1063,Engg Drawing,35,53,3
+1064,Thermodynamics,33,63,3
+1064,Fluid Mechanics,41,47,3
+1064,Engg Drawing,34,64,3
+1065,Data Structures,38,54,3
+1065,DBMS,40,59,3
+1065,Operating Systems,35,44,3
+1066,VLSI Design,33,45,5
+1066,Embedded Systems,34,58,5
+1066,Microprocessors,28,63,5
+1067,Data Structures,25,41,3
+1067,DBMS,21,44,3
+1067,Operating Systems,27,43,3
+1068,Thermodynamics,39,63,3
+1068,Fluid Mechanics,38,64,3
+1068,Engg Drawing,50,70,3
+1069,Thermodynamics,46,74,3
+1069,Fluid Mechanics,47,60,3
+1069,Engg Drawing,44,55,3
+1070,Machine Learning,29,49,5
+1070,Computer Networks,42,45,5
+1070,Software Engineering,29,62,5

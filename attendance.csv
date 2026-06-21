@@ -1,0 +1,211 @@
+student_id,subject,attended,total_classes
+1001,Machine Learning,27,50
+1001,Computer Networks,25,50
+1001,Software Engineering,20,50
+1002,Data Structures,46,50
+1002,DBMS,44,50
+1002,Operating Systems,46,50
+1003,Data Structures,43,50
+1003,DBMS,45,50
+1003,Operating Systems,43,50
+1004,Control Systems,46,50
+1004,Power Electronics,41,50
+1004,High Voltage Engg,45,50
+1005,Data Structures,37,50
+1005,DBMS,23,50
+1005,Operating Systems,25,50
+1006,Signals & Systems,23,50
+1006,Electronics,31,50
+1006,Circuit Theory,33,50
+1007,Machine Learning,32,50
+1007,Computer Networks,26,50
+1007,Software Engineering,33,50
+1008,Surveying,50,50
+1008,Structural Analysis,45,50
+1008,Concrete Tech,50,50
+1009,Control Systems,42,50
+1009,Power Electronics,43,50
+1009,High Voltage Engg,40,50
+1010,Data Structures,37,50
+1010,DBMS,36,50
+1010,Operating Systems,35,50
+1011,Machine Learning,42,50
+1011,Computer Networks,41,50
+1011,Software Engineering,38,50
+1012,Thermodynamics,29,50
+1012,Fluid Mechanics,33,50
+1012,Engg Drawing,30,50
+1013,Thermodynamics,42,50
+1013,Fluid Mechanics,39,50
+1013,Engg Drawing,34,50
+1014,Signals & Systems,36,50
+1014,Electronics,30,50
+1014,Circuit Theory,29,50
+1015,Circuit Analysis,42,50
+1015,Electrical Machines,43,50
+1015,Power Systems,41,50
+1016,Data Structures,41,50
+1016,DBMS,43,50
+1016,Operating Systems,38,50
+1017,Data Structures,40,50
+1017,DBMS,46,50
+1017,Operating Systems,48,50
+1018,Highway Engg,35,50
+1018,Geo Tech,39,50
+1018,Environmental Engg,42,50
+1019,Signals & Systems,30,50
+1019,Electronics,36,50
+1019,Circuit Theory,34,50
+1020,Highway Engg,47,50
+1020,Geo Tech,50,50
+1020,Environmental Engg,47,50
+1021,Surveying,34,50
+1021,Structural Analysis,27,50
+1021,Concrete Tech,30,50
+1022,VLSI Design,24,50
+1022,Embedded Systems,24,50
+1022,Microprocessors,22,50
+1023,Control Systems,40,50
+1023,Power Electronics,32,50
+1023,High Voltage Engg,38,50
+1024,Data Structures,32,50
+1024,DBMS,31,50
+1024,Operating Systems,33,50
+1025,Thermodynamics,27,50
+1025,Fluid Mechanics,28,50
+1025,Engg Drawing,20,50
+1026,Machine Learning,42,50
+1026,Computer Networks,43,50
+1026,Software Engineering,34,50
+1027,Machine Learning,32,50
+1027,Computer Networks,20,50
+1027,Software Engineering,33,50
+1028,Signals & Systems,42,50
+1028,Electronics,46,50
+1028,Circuit Theory,47,50
+1029,Machine Learning,36,50
+1029,Computer Networks,36,50
+1029,Software Engineering,39,50
+1030,Circuit Analysis,40,50
+1030,Electrical Machines,50,50
+1030,Power Systems,40,50
+1031,Circuit Analysis,40,50
+1031,Electrical Machines,43,50
+1031,Power Systems,50,50
+1032,Machine Design,47,50
+1032,Manufacturing Tech,45,50
+1032,CAD/CAM,49,50
+1033,Highway Engg,25,50
+1033,Geo Tech,20,50
+1033,Environmental Engg,32,50
+1034,Signals & Systems,33,50
+1034,Electronics,45,50
+1034,Circuit Theory,33,50
+1035,Signals & Systems,23,50
+1035,Electronics,21,50
+1035,Circuit Theory,33,50
+1036,Data Structures,36,50
+1036,DBMS,20,50
+1036,Operating Systems,35,50
+1037,Data Structures,50,50
+1037,DBMS,42,50
+1037,Operating Systems,48,50
+1038,VLSI Design,37,50
+1038,Embedded Systems,34,50
+1038,Microprocessors,28,50
+1039,Signals & Systems,45,50
+1039,Electronics,36,50
+1039,Circuit Theory,35,50
+1040,Highway Engg,42,50
+1040,Geo Tech,32,50
+1040,Environmental Engg,34,50
+1041,Data Structures,44,50
+1041,DBMS,36,50
+1041,Operating Systems,43,50
+1042,Data Structures,40,50
+1042,DBMS,35,50
+1042,Operating Systems,39,50
+1043,VLSI Design,35,50
+1043,Embedded Systems,34,50
+1043,Microprocessors,22,50
+1044,Machine Learning,43,50
+1044,Computer Networks,42,50
+1044,Software Engineering,39,50
+1045,Circuit Analysis,33,50
+1045,Electrical Machines,30,50
+1045,Power Systems,28,50
+1046,Highway Engg,33,50
+1046,Geo Tech,37,50
+1046,Environmental Engg,40,50
+1047,VLSI Design,26,50
+1047,Embedded Systems,28,50
+1047,Microprocessors,36,50
+1048,Highway Engg,26,50
+1048,Geo Tech,31,50
+1048,Environmental Engg,20,50
+1049,Thermodynamics,28,50
+1049,Fluid Mechanics,37,50
+1049,Engg Drawing,35,50
+1050,Data Structures,49,50
+1050,DBMS,47,50
+1050,Operating Systems,42,50
+1051,Signals & Systems,41,50
+1051,Electronics,46,50
+1051,Circuit Theory,49,50
+1052,Data Structures,24,50
+1052,DBMS,29,50
+1052,Operating Systems,23,50
+1053,Circuit Analysis,27,50
+1053,Electrical Machines,32,50
+1053,Power Systems,29,50
+1054,Highway Engg,21,50
+1054,Geo Tech,26,50
+1054,Environmental Engg,28,50
+1055,Thermodynamics,27,50
+1055,Fluid Mechanics,22,50
+1055,Engg Drawing,33,50
+1056,Machine Design,39,50
+1056,Manufacturing Tech,35,50
+1056,CAD/CAM,36,50
+1057,Circuit Analysis,22,50
+1057,Electrical Machines,28,50
+1057,Power Systems,26,50
+1058,VLSI Design,35,50
+1058,Embedded Systems,36,50
+1058,Microprocessors,33,50
+1059,VLSI Design,49,50
+1059,Embedded Systems,44,50
+1059,Microprocessors,47,50
+1060,Circuit Analysis,28,50
+1060,Electrical Machines,35,50
+1060,Power Systems,21,50
+1061,Data Structures,41,50
+1061,DBMS,33,50
+1061,Operating Systems,45,50
+1062,Circuit Analysis,28,50
+1062,Electrical Machines,25,50
+1062,Power Systems,34,50
+1063,Thermodynamics,38,50
+1063,Fluid Mechanics,33,50
+1063,Engg Drawing,38,50
+1064,Thermodynamics,33,50
+1064,Fluid Mechanics,37,50
+1064,Engg Drawing,39,50
+1065,Data Structures,45,50
+1065,DBMS,32,50
+1065,Operating Systems,37,50
+1066,VLSI Design,44,50
+1066,Embedded Systems,45,50
+1066,Microprocessors,45,50
+1067,Data Structures,21,50
+1067,DBMS,31,50
+1067,Operating Systems,34,50
+1068,Thermodynamics,48,50
+1068,Fluid Mechanics,47,50
+1068,Engg Drawing,41,50
+1069,Thermodynamics,43,50
+1069,Fluid Mechanics,44,50
+1069,Engg Drawing,48,50
+1070,Machine Learning,45,50
+1070,Computer Networks,39,50
+1070,Software Engineering,45,50
